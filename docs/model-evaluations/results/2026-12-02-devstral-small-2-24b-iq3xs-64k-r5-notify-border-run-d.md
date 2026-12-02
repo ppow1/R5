@@ -28,4 +28,4 @@
 
 ## Disposition
 
-**PROPOSED: not qualified** — for the fleet lane on P100 (dense speed); quality noted in this entry. Proposed by PT-033 Step 1; Pat rules at the PT-033 gate.
+**RULED: not qualified** (Pat, PT-033 gate, 2026-12-02) — for the fleet lane on P100 (dense speed); quality noted in this entry. Proposed by PT-033 Step 1; ruled by Pat at the PT-033 gate, 2026-12-02.

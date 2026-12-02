@@ -25,4 +25,4 @@
 
 ## Disposition
 
-**PROPOSED: retain** — fleet standard coder. Proposed by PT-033 Step 1; Pat rules at the PT-033 gate.
+**RULED: retain** (Pat, PT-033 gate, 2026-12-02) — fleet standard coder. Proposed by PT-033 Step 1; ruled by Pat at the PT-033 gate, 2026-12-02.
